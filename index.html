@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keşfet Türkiye | Şehrini Keşfet</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <header class="bg-white shadow-sm sticky top-0 z-50 p-4">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+            <h1 class="text-2xl font-bold text-teal-600 tracking-tight">KEŞFET TÜRKİYE</h1>
+            
+            <div class="relative w-full md:w-1/2 flex items-center">
+                <input type="text" placeholder="Nereyi keşfetmek istersin?" class="w-full border-2 border-gray-100 rounded-full py-3 px-6 shadow-sm focus:border-teal-400 outline-none transition-all">
+                <button class="absolute right-4 text-teal-500 hover:scale-110 transition-transform">
+                    <i class="fa-solid fa-microphone text-xl"></i>
+                </button>
+            </div>
+
+            <button class="bg-orange-500 text-white px-6 py-2 rounded-full font-semibold hover:bg-orange-600 shadow-lg transition-all active:scale-95">
+                <i class="fa-solid fa-star mr-2"></i>Reklam Ver
+            </button>
+        </div>
+    </header>
+
+    <section class="h-64 bg-slate-200 flex items-center justify-center text-gray-500 italic">
+        <div class="text-center">
+            <i class="fa-solid fa-map-location-dot text-5xl mb-2"></i>
+            <p>Türkiye Haritası Burada Yüklenecek...</p>
+        </div>
+    </section>
+
+    <main class="max-w-4xl mx-auto mt-12 p-6">
+        <div id="location-box" class="bg-white border-2 border-dashed border-teal-200 rounded-3xl p-10 text-center shadow-xl">
+            <div class="bg-teal-50 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                <i class="fa-solid fa-location-crosshairs text-3xl text-teal-500"></i>
+            </div>
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Çevrendeki Güzellikleri Kaçırma!</h2>
+            <p class="text-gray-600 mb-8 px-10">Sana en yakın restoranları, gizli kalmış tarihi yerleri ve popüler durakları göstermemizi ister misin? Konumunu paylaş, keşfe hemen başla.</p>
+            <button onclick="getLocation()" class="bg-teal-500 text-white px-10 py-4 rounded-full text-lg font-bold hover:bg-teal-600 transition-all shadow-md active:scale-95">
+                Konumu Etkinleştir
+            </button>
+        </div>
+    </main>
+
+    <script>
+        function getLocation() {
+            alert("Harika! Şimdi tarayıcının üst kısmındaki 'İzin Ver' butonuna tıkla.");
+            // Konum alma fonksiyonu buraya gelecek
+        }
+    </script>
+</body>
+</html>
